@@ -1,49 +1,94 @@
 {
   "overview": {
     "portales": {
-      "summary": "La semana combina señales de salud y moderación (cerveza como unidad estándar de alcohol), valorización del expertise sensorial en cerveza artesanal, activaciones de marca Quilmes en cultura rock, vida nocturna y fútbol como grandes generadores de ocasiones sociales de consumo."
+      "summary": "La semana combina señales de moderación y salud en torno al alcohol, presión sobre el consumo discrecional, Boca campeón y Colapinto como detonadores de ocasiones sociales masivas, y el vino renovando su disputa con la cerveza por identidad y premiumización."
     }
   },
   "pilares": {
     "WELLNESS": [
       {
-        "titulo_corto": "Cerveza y presión arterial",
-        "resumen": "El consumo excesivo de alcohol —con la cerveza (354 ml) como unidad estándar— emerge como factor de riesgo cardiovascular; expertos recomiendan moderación como parte del control de la hipertensión.",
+        "titulo_corto": "Crece el interés por sin alcohol",
+        "resumen": "Entre 4 y 4,4 millones de hogares argentinos estarían dispuestos a probar bebidas sin alcohol o de baja graduación, abriendo una oportunidad concreta para cervezas 0.0 y low-ABV.",
+        "medio": "TN",
+        "url": "https://tn.com.ar/economia/2026/11/30/tomar-menos-sin-dejar-de-brindar-crece-el-interes-por-las-bebidas-sin-alcohol-y-las-bodegas-enfrentan-un-nuevo-desafio"
+      },
+      {
+        "titulo_corto": "Cerveza y riesgo renal",
+        "resumen": "Un estudio asocia el consumo de cerveza con un 15% mayor probabilidad de lesión renal aguda, reforzando la barrera de salud de la categoría y el rol de las opciones sin alcohol.",
         "medio": "Infobae",
-        "url": "https://www.infobae.com/salud/2026/11/16/hipertension-por-que-puede-pasar-inadvertida-y-que-recomiendan-los-expertos-para-prevenir-complicaciones"
+        "url": "https://www.infobae.com/salud/2026/11/23/cerveza-vino-o-licor-que-bebida-afecta-mas-a-los-rinones"
       }
     ],
     "SOCIALIZING": [
       {
-        "titulo_corto": "Éxodo xeneize a la final",
-        "resumen": "Miles de hinchas de Boca viajan a Barranquilla para la Final de la Copa Sudamericana en un éxodo festivo con cánticos en el avión, activando una ocasión social masiva de celebración colectiva.",
-        "medio": "Olé",
-        "url": "https://www.ole.com.ar/boca-juniors/boca-juniors-final-atletico-mineiro-colombia-barranquilla-vuelo-cancion-avion_0_d1ZzGJnQDk.html"
-      }
-    ],
-    "AFFORDABILITY": [],
-    "IMAGE": [],
-    "TASTE": [
-      {
-        "titulo_corto": "Sommelier de cerveza en auge",
-        "resumen": "María Sol Cravello desafió los consejos y se convirtió en sommelier de cerveza de proyección internacional, visibilizando el crecimiento del expertise sensorial y la sofisticación del consumo artesanal.",
-        "medio": "TN",
-        "url": "https://tn.com.ar/campo/2026/11/14/le-recomendaron-que-no-se-dedicara-a-la-cerveza-pero-desafio-el-consejo-y-ahora-brilla-como-sommelier-todo-depende-del-campo"
-      }
-    ],
-    "SPORTS": [],
-    "EVENTS": [
-      {
-        "titulo_corto": "Quilmes Rock 2027 genera expectativa",
-        "resumen": "El misterioso anuncio 'Henry y La Palangana' reaviva la ilusión del reencuentro de Gustavo Cordera con Bersuit, con pistas que apuntan al Quilmes Rock 2027 como escenario de la reunión.",
+        "titulo_corto": "República Folklore copa Buenos Aires",
+        "resumen": "El primer festival de folklore masivo en Buenos Aires reúne a Soledad, Los Nocheros y Abel Pintos con asados, brindis y un público diverso, reforzando la ocasión de consumo en eventos culturales al aire libre.",
         "medio": "Infobae",
-        "url": "https://www.infobae.com/teleshow/2026/11/14/henry-y-la-palangana-el-enigmatico-nombre-que-desperto-la-ilusion-del-reencuentro-entre-gustavo-cordera-y-bersuit"
+        "url": "https://www.infobae.com/teleshow/2026/11/23/republica-folklore-cerro-su-segundo-dia-con-los-30-anos-de-soledad-la-fiesta-de-los-nocheros-y-el-show-de-jorge-rojas"
+      }
+    ],
+    "AFFORDABILITY": [
+      {
+        "titulo_corto": "Turismo cayó 30% en fin de semana largo",
+        "resumen": "El gasto turístico del fin de semana largo de noviembre cayó un 30,3% real interanual con 17% menos de viajeros, señal de que el consumo discrecional sigue bajo presión.",
+        "medio": "TN",
+        "url": "https://tn.com.ar/economia/2026/11/23/fin-de-semana-largo-viajaron-menos-argentinos-por-el-pais-y-el-gasto-total-cayo-30-real-contra-el-ano-pasado"
       },
       {
-        "titulo_corto": "Agenda cultural: bares y degustaciones",
-        "resumen": "La semana porteña combina el recorrido de bares del barrio 'Chaca y vino', degustaciones gastronómicas y el festival 'Como un rayo', mostrando activa actividad social en torno a gastronomía y bebidas.",
+        "titulo_corto": "El 43% ya compra con tarjeta en super",
+        "resumen": "El 43% de las ventas de supermercados se realiza con tarjeta de crédito, mostrando un consumidor que financia hasta la compra cotidiana y tiene menor margen para consumos discrecionales como bebidas.",
+        "medio": "Página/12",
+        "url": "https://www.pagina12.com.ar/2026/11/23/milei-niega-que-la-gente-no-llega-a-fin-de-mes-pero-crece-el-uso-de-tarjetas-de-credito-en-los-supermercados"
+      }
+    ],
+    "IMAGE": [
+      {
+        "titulo_corto": "El vino suma diferencial frente a la cerveza",
+        "resumen": "El Día del Vino Argentino pone en foco al vino como bebida nacional con identidad y reconocimiento internacional, explicitando su competencia con la cerveza por imagen y premiumización.",
         "medio": "Infobae",
-        "url": "https://www.infobae.com/cultura/agenda-cultura/2026/11/13/guia-de-arte-y-cultura-semana-del-13-al-20-de-noviembre-2026"
+        "url": "https://www.infobae.com/tendencias/2026/11/24/dia-del-vino-argentino-por-que-es-la-bebida-nacional-y-cuales-son-las-cinco-claves-de-su-futuro"
+      },
+      {
+        "titulo_corto": "Gastronomía argentina al podio global",
+        "resumen": "Gran Dabbang, en Palermo, recibió el Discovery Gem Award 2027 de La Liste en París, posicionando a Buenos Aires como destino gastronómico mundial y elevando la vara de la experiencia en salidas.",
+        "medio": "Infobae",
+        "url": "https://www.infobae.com/tendencias/2026/11/23/un-restaurante-argentino-fue-distinguido-como-una-de-las-joyas-de-la-gastronomia-global-donde-queda-y-que-propone"
+      }
+    ],
+    "TASTE": [
+      {
+        "titulo_corto": "Cerveza negra entra en la parrilla",
+        "resumen": "Una salsa de cerveza negra aparece entre las ocho recetas propuestas para acompañar la carne, reforzando el rol de la cerveza como ingrediente en el ritual del asado argentino.",
+        "medio": "Infobae",
+        "url": "https://www.infobae.com/tendencias/2026/11/24/mas-alla-del-chimichurri-y-la-criolla-ocho-recetas-de-salsas-para-acompanar-la-carne-e-innovar-en-la-cocina"
+      },
+      {
+        "titulo_corto": "El soju avanza en las mesas argentinas",
+        "resumen": "Las bebidas coreanas lideradas por el soju conquistan espacios en la gastronomía local, compitiendo por la ocasión social que históricamente ocuparon la cerveza y el fernet.",
+        "medio": "La Nación",
+        "url": "https://www.lanacion.com.ar/lifestyle/despues-del-kimchi-viene-el-soju-las-bebidas-coreanas-que-conquistan-las-mesas-argentinas-nid22112026"
+      }
+    ],
+    "SPORTS": [
+      {
+        "titulo_corto": "Boca campeón tras 18 años de sequía",
+        "resumen": "El gol de Merentiel consagró a Boca en Barranquilla y desató festejos masivos en Buenos Aires, generando una ocasión de consumo colectivo de alta intensidad en bares y reuniones.",
+        "medio": "Olé",
+        "url": "https://www.ole.com.ar/boca-juniors/cuenta-pendiente-miguel-merentiel-finales-copa-sudamericana-boca-campeon_0_0qqhjz4zrT.html"
+      },
+      {
+        "titulo_corto": "Colapinto cierra su mejor año en F1",
+        "resumen": "El sexto puesto en Las Vegas cierra la mejor temporada de Colapinto en la F1, consolidándolo como fenómeno cultural que moviliza a millones de argentinos frente a las pantallas y en bares.",
+        "medio": "Infobae",
+        "url": "https://www.infobae.com/deportes/2026/11/23/las-6-razones-que-explican-la-recuperacion-de-franco-colapinto-en-el-gp-de-las-vegas-por-que-termina-su-mejor-ano-en-la-f1"
+      }
+    ],
+    "EVENTS": [
+      {
+        "titulo_corto": "Pueblo con Oktoberfest en ranking mundial",
+        "resumen": "Villa General Belgrano, con su tradición de cerveza artesanal y Oktoberfest, integra la lista de los ocho pueblos argentinos candidatos a mejor destino de turismo rural del mundo.",
+        "medio": "Infobae",
+        "url": "https://www.infobae.com/tendencias/2026/11/24/cuales-son-los-ocho-pueblos-argentinos-que-compiten-por-ser-los-mejores-del-mundo-en-turismo-rural"
       }
     ]
   }
