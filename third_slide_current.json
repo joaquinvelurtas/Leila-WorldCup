@@ -2,96 +2,92 @@
   "schema_version": 3,
   "methodology_version": "sauron_insights_v2",
   "period": {
-    "period_id": "2026-W47",
-    "from_date": "2026-11-10",
-    "to_date": "2026-11-16",
+    "period_id": "2026-W48",
+    "from_date": "2026-11-18",
+    "to_date": "2026-11-24",
     "days": 7
   },
   "trend_status": {
     "emerging": [
       {
-        "topic_id": "festival_cerveza_primavera",
-        "title": "Ola de festivales de cerveza artesanal en noviembre",
-        "summary": "Ola de festivales regionales de cerveza (Quilmes, Salta, San Luis, La Plata) consolida noviembre como pico estacional de consumo presencial; cerveza artesanal y gastronomía local son el eje del formato.",
-        "current_value": 4,
+        "topic_id": "innovacion_wellness_cerveza",
+        "title": "Sin alcohol que convence por sabor",
+        "summary": "4,4 millones de hogares declaran interés en bebidas sin alcohol mientras un post viral muestra que la 0.0 conquista por sabor, no por restricción. Oportunidad de producto más allá del wellness clásico.",
+        "current_value": 12,
         "historical_value": null,
-        "source_support": [
-          "news"
-        ]
-      },
-      {
-        "topic_id": "quilmes_musica_argentina",
-        "title": "Quilmes Rock 2027 genera expectativa orgánica",
-        "summary": "El anuncio 'Henry y La Palangana' (posible reencuentro Cordera/Bersuit) reactiva a Quilmes en el territorio de rock argentino, generando expectativa masiva antes de confirmar el Quilmes Rock 2027.",
-        "current_value": 1,
-        "historical_value": null,
-        "source_support": [
-          "news"
-        ]
-      }
-    ],
-    "persistent": [
-      {
-        "topic_id": "cerveza_ritual_social",
-        "title": "Cerveza en las grandes ocasiones sociales",
-        "summary": "Copa Sud (éxodo masivo) y Marcha del Orgullo (after Peaches) confirman que los eventos de alta intensidad emocional son el principal activador del consumo social de cerveza, presente desde W37.",
-        "current_value": 8,
-        "historical_value": 4,
         "source_support": [
           "x",
           "news"
         ]
       },
       {
-        "topic_id": "premium_supermercado",
-        "title": "Calidad vs estatus de marca en debate activo",
-        "summary": "El debate sobre calidad percibida de cervezas (viral ranking: Stella 'sobrevalorada', Andes 'top maltoso') continúa siendo uno de los temas más activos en X, con 21k views; señal presente desde W37.",
-        "current_value": 5,
-        "historical_value": 4,
+        "topic_id": "cerveza_y_futbol",
+        "title": "Copa y F1: semana épica de pasión argentina",
+        "summary": "Boca campeón tras 18 años y Colapinto con su mejor resultado en F1 generaron dos grandes momentos de consumo colectivo, con bares llenos y reuniones espontáneas en simultáneo.",
+        "current_value": 2,
+        "historical_value": null,
         "source_support": [
-          "x"
+          "news"
+        ]
+      },
+      {
+        "topic_id": "festival_cerveza_primavera",
+        "title": "Festivales masivos de cerveza, música y primavera",
+        "summary": "Quilmes Rock, Novembeer artesanal, República Folklore y Fiesta Provincial de la Cerveza coinciden en noviembre, formando una ola de eventos masivos que activan la ocasión cervecera con público joven.",
+        "current_value": 5,
+        "historical_value": null,
+        "source_support": [
+          "x",
+          "news"
         ]
       }
     ],
+    "persistent": [],
     "declining": []
   },
   "market_radar": {
     "brand": [
       {
         "entity": "Quilmes",
-        "headline": "Quilmes Rock 2027: anticipación cultural",
-        "summary": "El anuncio 'Henry y La Palangana' instala a Quilmes Rock 2027 como marco del posible reencuentro Cordera/Bersuit, generando expectativa orgánica de alto impacto antes de cualquier confirmación oficial.",
+        "headline": "Rock, Copa y juventud como territorio",
+        "summary": "Quilmes Rock convoca masivamente con público joven en la semana en que Boca ganó la Copa y Colapinto cerró su mejor F1, concentrando en pocos días los passion points donde la marca ya está plantada.",
         "asset_key": null
       },
       {
-        "entity": "Andes Origen",
-        "headline": "Liderazgo de valor en rankings de consumidores",
-        "summary": "Ranking viral (21k views) posiciona a Andes como líder de valor y calidad real frente a Stella Artois 'sobrevalorada', reforzando autenticidad como diferenciador vs premium percibido.",
+        "entity": "Flying Fish",
+        "headline": "Nueva marca que entra con identidad de sabor",
+        "summary": "Flying Fish, marca sudafricana de cervezas con fruta, suma agencia draftLine Argentina en su desembarco local, ampliando la competencia en el segmento de cervezas saborizadas y de imagen joven.",
         "asset_key": null
       }
     ],
     "category": [
       {
-        "entity": "Cerveza artesanal",
-        "headline": "Noviembre: pico de festivales presenciales",
-        "summary": "Ola de festivales (Quilmes, Salta, San Luis, La Plata) confirma noviembre como pico de consumo presencial; artesanales y gastronomía local articulan eventos de alta convocatoria familiar y cultural.",
+        "entity": "Consumidor argentino",
+        "headline": "Consumo bajo estrés, placer resistente",
+        "summary": "El gasto turístico cayó 30% real y el 43% de las ventas de super van con tarjeta, pero los bares llenos por Boca y los festivales masivos muestran que el placer de alto significado resiste la presión.",
         "asset_key": null
       },
       {
-        "entity": "Sommelier de cerveza",
-        "headline": "Expertise sensorial gana visibilidad mainstream",
-        "summary": "Sommelier argentina reconocida internacionalmente como experta en cerveza (cobertura TN) señala que la pericia sensorial supera nichos artesanales y empieza a generar estatus en medios masivos.",
+        "entity": "Categoría cerveza",
+        "headline": "El sin alcohol gana por sabor y contexto",
+        "summary": "4,4 millones de hogares dispuestos a probar opciones sin alcohol y conversaciones en X donde la 0.0 aparece como elección genuina al volante abren el segmento más allá del marco de restricción.",
         "asset_key": null
       }
     ],
     "competition": [
       {
-        "entity": "Vermut y vino",
-        "headline": "Presencia en festivales mixtos premium",
-        "summary": "El festival de Palermo combina cerveza con vermut, vino y más de 100 bebidas; la cerveza comparte la ocasión con alternativas que también crecen en valor cultural y gastronómico.",
+        "entity": "Vino argentino",
+        "headline": "Bebida nacional con identidad renovada",
+        "summary": "El Día del Vino Argentino refuerza su identidad como bebida nacional por decreto, con reconocimiento global creciente. Infobae menciona la competencia con la cerveza por imagen y premiumización.",
+        "asset_key": null
+      },
+      {
+        "entity": "Soju / bebidas coreanas",
+        "headline": "El soju irrumpe en la mesa argentina",
+        "summary": "Las bebidas coreanas lideradas por el soju conquistan espacios en la gastronomía local según La Nación, compitiendo por la ocasión social de birra con amigos en restós y casas.",
         "asset_key": null
       }
     ],
-    "takeaway": "Ocasiones masivas (Copa Sud, Marcha, festivales) impulsan consumo; la tensión precio-calidad transforma el portfolio, el consumidor que celebra también elige con criterio."
+    "takeaway": "Gana quien entiende que este consumidor elige dónde gastar, no si gasta. Presión económica y eventos masivos conviven: el placer de alto significado es el territorio clave."
   }
 }
