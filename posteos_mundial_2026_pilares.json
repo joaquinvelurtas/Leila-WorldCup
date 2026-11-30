@@ -1,94 +1,87 @@
 {
   "overview": {
     "portales": {
-      "summary": "La semana combina señales de moderación y salud en torno al alcohol, presión sobre el consumo discrecional, Boca campeón y Colapinto como detonadores de ocasiones sociales masivas, y el vino renovando su disputa con la cerveza por identidad y premiumización."
+      "summary": "La conversación de portales combina una industria cervecera afectada por el clima que empuja sabores frutales, hogares que exploran bebidas sin alcohol, bares top y polos gastronómicos como ocasiones de salida, cerveza premium en el radar de precios frente a Brasil y presupuesto bajo presión."
     }
   },
   "pilares": {
     "WELLNESS": [
       {
-        "titulo_corto": "Crece el interés por sin alcohol",
-        "resumen": "Entre 4 y 4,4 millones de hogares argentinos estarían dispuestos a probar bebidas sin alcohol o de baja graduación, abriendo una oportunidad concreta para cervezas 0.0 y low-ABV.",
+        "titulo_corto": "Hogares exploran bebidas sin alcohol",
+        "resumen": "Entre 4 y 4,4 millones de hogares argentinos declaran interés en alternativas sin alcohol o de baja graduación, señal firme de moderación que abre espacio para variantes 0.0 de cerveza.",
         "medio": "TN",
         "url": "https://tn.com.ar/economia/2026/11/30/tomar-menos-sin-dejar-de-brindar-crece-el-interes-por-las-bebidas-sin-alcohol-y-las-bodegas-enfrentan-un-nuevo-desafio"
       },
       {
-        "titulo_corto": "Cerveza y riesgo renal",
-        "resumen": "Un estudio asocia el consumo de cerveza con un 15% mayor probabilidad de lesión renal aguda, reforzando la barrera de salud de la categoría y el rol de las opciones sin alcohol.",
+        "titulo_corto": "Salud y bienestar ganan presupuesto",
+        "resumen": "En medio de la caída general del consumo, salud y bienestar crecen en el gasto de los hogares: medicamentos ligados a wellness pasan de 2% a 9% entre 2025 y 2026, reforzando la barrera wellness.",
         "medio": "Infobae",
-        "url": "https://www.infobae.com/salud/2026/11/23/cerveza-vino-o-licor-que-bebida-afecta-mas-a-los-rinones"
+        "url": "https://www.infobae.com/economia/2026/11/30/consumo-en-medio-de-la-caida-general-salud-y-bienestar-ganan-espacio-en-el-presupuesto-de-los-hogares"
       }
     ],
     "SOCIALIZING": [
       {
-        "titulo_corto": "República Folklore copa Buenos Aires",
-        "resumen": "El primer festival de folklore masivo en Buenos Aires reúne a Soledad, Los Nocheros y Abel Pintos con asados, brindis y un público diverso, reforzando la ocasión de consumo en eventos culturales al aire libre.",
-        "medio": "Infobae",
-        "url": "https://www.infobae.com/teleshow/2026/11/23/republica-folklore-cerro-su-segundo-dia-con-los-30-anos-de-soledad-la-fiesta-de-los-nocheros-y-el-show-de-jorge-rojas"
+        "titulo_corto": "Tres Monos, mejor bar del país",
+        "resumen": "El ranking The List 33 consagra a Tres Monos como mejor bar de Argentina, con Cochinchina y Víctor Audio Bar en el podio: la coctelería porteña sigue siendo un territorio aspiracional de salidas.",
+        "medio": "La Nación",
+        "url": "https://www.lanacion.com.ar/que-sale/eligieron-a-los-33-mejores-bares-de-argentina-cual-quedo-primero-y-quienes-completaron-el-podio-nid25112026"
+      },
+      {
+        "titulo_corto": "Polo gastronómico del oeste GBA",
+        "resumen": "El circuito Thays Parque Leloir crece como polo premium del oeste, con Cervecería Patagonia y otras marcas: el encuentro fuera del hogar se descentraliza hacia el conurbano.",
+        "medio": "La Nación",
+        "url": "https://www.lanacion.com.ar/salud/el-carilo-del-oeste-un-circuito-gastronomico-que-crece-y-suma-nuevas-propuestas-nid27112026"
       }
     ],
     "AFFORDABILITY": [
       {
-        "titulo_corto": "Turismo cayó 30% en fin de semana largo",
-        "resumen": "El gasto turístico del fin de semana largo de noviembre cayó un 30,3% real interanual con 17% menos de viajeros, señal de que el consumo discrecional sigue bajo presión.",
-        "medio": "TN",
-        "url": "https://tn.com.ar/economia/2026/11/23/fin-de-semana-largo-viajaron-menos-argentinos-por-el-pais-y-el-gasto-total-cayo-30-real-contra-el-ano-pasado"
+        "titulo_corto": "Cerveza más cara que en Brasil",
+        "resumen": "Comparativa viral: una cerveza belga de 350 ml cuesta $1.200 en Brasil vs. $2.800 en Argentina, ampliando la percepción de que las bebidas locales están caras frente al resto de la región.",
+        "medio": "Infobae",
+        "url": "https://www.infobae.com/economia/2026/11/29/viajo-a-brasil-y-mostro-los-precios-de-las-bebidas-en-un-supermercado-son-mas-baratas-o-mas-caras-que-en-la-argentina"
       },
       {
-        "titulo_corto": "El 43% ya compra con tarjeta en super",
-        "resumen": "El 43% de las ventas de supermercados se realiza con tarjeta de crédito, mostrando un consumidor que financia hasta la compra cotidiana y tiene menor margen para consumos discrecionales como bebidas.",
-        "medio": "Página/12",
-        "url": "https://www.pagina12.com.ar/2026/11/23/milei-niega-que-la-gente-no-llega-a-fin-de-mes-pero-crece-el-uso-de-tarjetas-de-credito-en-los-supermercados"
+        "titulo_corto": "72% no cubre la canasta",
+        "resumen": "Un informe del Instituto Gino Germani de la UBA reporta que el 72% de los trabajadores no alcanza a cubrir la canasta básica, limitando el margen para consumos discrecionales como salidas y cerveza.",
+        "medio": "Página 12",
+        "url": "https://www.pagina12.com.ar/2026/11/29/el-72-de-los-trabajadores-argentinos-no-llega-a-cubrir-la-canasta-basica"
       }
     ],
     "IMAGE": [
       {
-        "titulo_corto": "El vino suma diferencial frente a la cerveza",
-        "resumen": "El Día del Vino Argentino pone en foco al vino como bebida nacional con identidad y reconocimiento internacional, explicitando su competencia con la cerveza por imagen y premiumización.",
-        "medio": "Infobae",
-        "url": "https://www.infobae.com/tendencias/2026/11/24/dia-del-vino-argentino-por-que-es-la-bebida-nacional-y-cuales-son-las-cinco-claves-de-su-futuro"
+        "titulo_corto": "Mujer líder de I+D en Quilmes",
+        "resumen": "Alejandra Gribaldo encabeza el mejoramiento genético de cebada e Investigación y Desarrollo en Cervecería y Maltería Quilmes, reforzando la identidad agroindustrial y la narrativa de innovación de la marca.",
+        "medio": "La Nación",
+        "url": "https://www.lanacion.com.ar/economia/campo/a-los-47-anos-alejandra-gribaldo-repasa-una-trayectoria-en-ascenso-en-un-gigante-agroindustrial-nid30112026"
       },
       {
-        "titulo_corto": "Gastronomía argentina al podio global",
-        "resumen": "Gran Dabbang, en Palermo, recibió el Discovery Gem Award 2027 de La Liste en París, posicionando a Buenos Aires como destino gastronómico mundial y elevando la vara de la experiencia en salidas.",
-        "medio": "Infobae",
-        "url": "https://www.infobae.com/tendencias/2026/11/23/un-restaurante-argentino-fue-distinguido-como-una-de-las-joyas-de-la-gastronomia-global-donde-queda-y-que-propone"
+        "titulo_corto": "Vino + Borges: cultura aspiracional",
+        "resumen": "Zuccardi y la Fundación Borges lanzan un blend de edición limitada con el 'Soneto del vino' manuscrito en la etiqueta: el vino refuerza códigos de autor y cultura como terreno competitivo frente a cerveza.",
+        "medio": "La Nación",
+        "url": "https://www.lanacion.com.ar/cultura/el-soneto-del-vino-de-borges-inspiro-un-blend-de-edicion-limitada-para-coronar-los-homenajes-al-nid25112026"
       }
     ],
     "TASTE": [
       {
-        "titulo_corto": "Cerveza negra entra en la parrilla",
-        "resumen": "Una salsa de cerveza negra aparece entre las ocho recetas propuestas para acompañar la carne, reforzando el rol de la cerveza como ingrediente en el ritual del asado argentino.",
-        "medio": "Infobae",
-        "url": "https://www.infobae.com/tendencias/2026/11/24/mas-alla-del-chimichurri-y-la-criolla-ocho-recetas-de-salsas-para-acompanar-la-carne-e-innovar-en-la-cocina"
-      },
-      {
-        "titulo_corto": "El soju avanza en las mesas argentinas",
-        "resumen": "Las bebidas coreanas lideradas por el soju conquistan espacios en la gastronomía local, compitiendo por la ocasión social que históricamente ocuparon la cerveza y el fernet.",
+        "titulo_corto": "Cervecera apuesta a lo frutal",
+        "resumen": "La industria cervecera argentina, golpeada por el clima, se apoya en sabores frutales y refrescantes para empujar el verano: señal clara de innovación de portafolio hacia perfiles más suaves y livianos.",
         "medio": "La Nación",
-        "url": "https://www.lanacion.com.ar/lifestyle/despues-del-kimchi-viene-el-soju-las-bebidas-coreanas-que-conquistan-las-mesas-argentinas-nid22112026"
+        "url": "https://www.lanacion.com.ar/economia/golpeada-por-el-nino-la-industria-cervecera-se-apoya-en-los-sabores-frutales-para-impulsar-el-verano-nid30112026"
       }
     ],
-    "SPORTS": [
-      {
-        "titulo_corto": "Boca campeón tras 18 años de sequía",
-        "resumen": "El gol de Merentiel consagró a Boca en Barranquilla y desató festejos masivos en Buenos Aires, generando una ocasión de consumo colectivo de alta intensidad en bares y reuniones.",
-        "medio": "Olé",
-        "url": "https://www.ole.com.ar/boca-juniors/cuenta-pendiente-miguel-merentiel-finales-copa-sudamericana-boca-campeon_0_0qqhjz4zrT.html"
-      },
-      {
-        "titulo_corto": "Colapinto cierra su mejor año en F1",
-        "resumen": "El sexto puesto en Las Vegas cierra la mejor temporada de Colapinto en la F1, consolidándolo como fenómeno cultural que moviliza a millones de argentinos frente a las pantallas y en bares.",
-        "medio": "Infobae",
-        "url": "https://www.infobae.com/deportes/2026/11/23/las-6-razones-que-explican-la-recuperacion-de-franco-colapinto-en-el-gp-de-las-vegas-por-que-termina-su-mejor-ano-en-la-f1"
-      }
-    ],
+    "SPORTS": [],
     "EVENTS": [
       {
-        "titulo_corto": "Pueblo con Oktoberfest en ranking mundial",
-        "resumen": "Villa General Belgrano, con su tradición de cerveza artesanal y Oktoberfest, integra la lista de los ocho pueblos argentinos candidatos a mejor destino de turismo rural del mundo.",
-        "medio": "Infobae",
-        "url": "https://www.infobae.com/tendencias/2026/11/24/cuales-son-los-ocho-pueblos-argentinos-que-compiten-por-ser-los-mejores-del-mundo-en-turismo-rural"
+        "titulo_corto": "American Food Week con Miller",
+        "resumen": "La American Food Week en Buenos Aires combina hamburguesas y ribs con cerveza Miller en promos de bares y resto-bares: una ocasión gastronómica con activación concreta de cerveza premium internacional.",
+        "medio": "La Nación",
+        "url": "https://www.lanacion.com.ar/que-sale/descuentos-en-hamburguesas-ribs-y-cookies-cuando-es-la-american-food-week-y-cuales-son-los-nid27112026"
+      },
+      {
+        "titulo_corto": "Cosquín Rock proyecta Abu Dabi",
+        "resumen": "José Palazzo, titular de Cosquín Rock, anuncia posible desembarco en Abu Dabi: los festivales argentinos siguen siendo plataforma clave de consumo y marcas en ocasiones masivas.",
+        "medio": "La Nación",
+        "url": "https://www.lanacion.com.ar/espectaculos/musica/jose-palazzo-el-senor-cosquin-rock-la-deuda-que-ya-no-podra-saldar-el-gran-cambio-que-hizo-en-su-vida-y-la-posibilidad-de-desembarcar-en-abu-dabi-nid30112026"
       }
     ]
   }
