@@ -2,28 +2,28 @@
   "schema_version": 3,
   "methodology_version": "sauron_insights_v2",
   "period": {
-    "period_id": "2026-W48",
-    "from_date": "2026-11-18",
-    "to_date": "2026-11-24",
+    "period_id": "2026-W49",
+    "from_date": "2026-11-24",
+    "to_date": "2026-11-30",
     "days": 7
   },
   "trend_status": {
     "emerging": [
       {
-        "topic_id": "innovacion_wellness_cerveza",
-        "title": "Sin alcohol que convence por sabor",
-        "summary": "4,4 millones de hogares declaran interés en bebidas sin alcohol mientras un post viral muestra que la 0.0 conquista por sabor, no por restricción. Oportunidad de producto más allá del wellness clásico.",
-        "current_value": 12,
+        "topic_id": "cerveza_saborizada_frutal",
+        "title": "Cerveceras pivotan a sabores frutales en verano",
+        "summary": "La industria, afectada por el clima y la caída de consumo, apuesta a cervezas frutales y de baja graduación para capturar un paladar que busca propuestas refrescantes y menos amargas.",
+        "current_value": 1,
         "historical_value": null,
         "source_support": [
-          "x",
-          "news"
+          "news",
+          "x"
         ]
       },
       {
-        "topic_id": "cerveza_y_futbol",
-        "title": "Copa y F1: semana épica de pasión argentina",
-        "summary": "Boca campeón tras 18 años y Colapinto con su mejor resultado en F1 generaron dos grandes momentos de consumo colectivo, con bares llenos y reuniones espontáneas en simultáneo.",
+        "topic_id": "innovacion_wellness_cerveza",
+        "title": "Hogares sobrios sin dejar de brindar",
+        "summary": "Entre 4 y 4,4 millones de hogares declaran interés en bebidas sin alcohol y la salud gana presupuesto: la moderación deja de ser nicho y abre espacio concreto a variantes 0.0.",
         "current_value": 2,
         "historical_value": null,
         "source_support": [
@@ -31,14 +31,13 @@
         ]
       },
       {
-        "topic_id": "festival_cerveza_primavera",
-        "title": "Festivales masivos de cerveza, música y primavera",
-        "summary": "Quilmes Rock, Novembeer artesanal, República Folklore y Fiesta Provincial de la Cerveza coinciden en noviembre, formando una ola de eventos masivos que activan la ocasión cervecera con público joven.",
-        "current_value": 5,
+        "topic_id": "premium_supermercado",
+        "title": "Jerarquías de marca: Stella arriba, Quilmes en 3ra",
+        "summary": "Un ranking viral con 8 mil likes consagra a Stella y Heineken en la cima y relega a Quilmes y Brahma a tercera línea: la cerveza se usa como marcador de clase y preferencia.",
+        "current_value": 1,
         "historical_value": null,
         "source_support": [
-          "x",
-          "news"
+          "x"
         ]
       }
     ],
@@ -49,45 +48,45 @@
     "brand": [
       {
         "entity": "Quilmes",
-        "headline": "Rock, Copa y juventud como territorio",
-        "summary": "Quilmes Rock convoca masivamente con público joven en la semana en que Boca ganó la Copa y Colapinto cerró su mejor F1, concentrando en pocos días los passion points donde la marca ya está plantada.",
+        "headline": "I+D con rostro de mujer agroindustrial",
+        "summary": "Alejandra Gribaldo lidera mejoramiento genético de cebada en Cervecería y Maltería Quilmes: una narrativa de ciencia, campo y liderazgo femenino para fortalecer identidad corporativa.",
         "asset_key": null
       },
       {
-        "entity": "Flying Fish",
-        "headline": "Nueva marca que entra con identidad de sabor",
-        "summary": "Flying Fish, marca sudafricana de cervezas con fruta, suma agencia draftLine Argentina en su desembarco local, ampliando la competencia en el segmento de cervezas saborizadas y de imagen joven.",
+        "entity": "Stella Artois",
+        "headline": "Top del ranking consumidor orgánico",
+        "summary": "Un ranking personal viral posiciona a Stella en el tope junto a Heineken, confirmando su rol aspiracional y la tracción premium que capitaliza en recitales y salidas sociales.",
         "asset_key": null
       }
     ],
     "category": [
       {
-        "entity": "Consumidor argentino",
-        "headline": "Consumo bajo estrés, placer resistente",
-        "summary": "El gasto turístico cayó 30% real y el 43% de las ventas de super van con tarjeta, pero los bares llenos por Boca y los festivales masivos muestran que el placer de alto significado resiste la presión.",
+        "entity": "Innovación en sabores",
+        "headline": "Dulces, frutales y bajos en calorías",
+        "summary": "Quilmes y CCU responden a la caída de consumo con lanzamientos frutales, dulces y light para competir con gin y bebidas listas: el portafolio se vuelve más femenino y veraniego.",
         "asset_key": null
       },
       {
-        "entity": "Categoría cerveza",
-        "headline": "El sin alcohol gana por sabor y contexto",
-        "summary": "4,4 millones de hogares dispuestos a probar opciones sin alcohol y conversaciones en X donde la 0.0 aparece como elección genuina al volante abren el segmento más allá del marco de restricción.",
+        "entity": "Precio relativo",
+        "headline": "Cerveza argentina cara frente a la región",
+        "summary": "Comparativa viral muestra que la cerveza belga cuesta $1.200 en Brasil vs $2.800 en Argentina: la percepción de 'bebidas caras' se instala en un hogar con 72% debajo de la canasta.",
         "asset_key": null
       }
     ],
     "competition": [
       {
         "entity": "Vino argentino",
-        "headline": "Bebida nacional con identidad renovada",
-        "summary": "El Día del Vino Argentino refuerza su identidad como bebida nacional por decreto, con reconocimiento global creciente. Infobae menciona la competencia con la cerveza por imagen y premiumización.",
+        "headline": "Cultura alta y espumantes premiados",
+        "summary": "Zuccardi lanza blend con 'Soneto del vino' de Borges y Chandon es premiado como mejor espumante: el vino se consolida como territorio cultural y celebratorio frente a la cerveza.",
         "asset_key": null
       },
       {
-        "entity": "Soju / bebidas coreanas",
-        "headline": "El soju irrumpe en la mesa argentina",
-        "summary": "Las bebidas coreanas lideradas por el soju conquistan espacios en la gastronomía local según La Nación, compitiendo por la ocasión social de birra con amigos en restós y casas.",
+        "entity": "Gin y RTDs",
+        "headline": "Avanzan en ocasiones jóvenes",
+        "summary": "Gin, aperitivos y bebidas listas para tomar ganan terreno entre jóvenes y presionan el share de cerveza en reuniones informales, salidas y previas: la competencia ya no es solo con otra birra.",
         "asset_key": null
       }
     ],
-    "takeaway": "Gana quien entiende que este consumidor elige dónde gastar, no si gasta. Presión económica y eventos masivos conviven: el placer de alto significado es el territorio clave."
+    "takeaway": "La industria cervecera pivota a frutal/light mientras crece la sobriedad: oportunidad para elevar Stella aspiracional y renovar Quilmes y Brahma."
   }
 }

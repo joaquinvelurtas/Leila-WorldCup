@@ -22,7 +22,9 @@
         "cerveza y salud cardiovascular",
         "sin alcohol por sabor",
         "moderación por contexto",
-        "cerveza 0.0 conquista por sabor"
+        "cerveza 0.0 conquista por sabor",
+        "hogares sobrios 2026",
+        "4 millones hogares sin alcohol"
       ],
       "series": [
         {
@@ -105,6 +107,15 @@
           "x_engagement": 62,
           "x_views": 12465,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-11-24",
+          "to_date": "2026-11-30",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 2
         }
       ]
     },
@@ -117,7 +128,9 @@
         "Brahma dulce",
         "Schneider limón",
         "Stones Lemon",
-        "Stones Maracuyá"
+        "Stones Maracuyá",
+        "industria cervecera sabores frutales",
+        "innovacion cerveza frutal verano 2026"
       ],
       "series": [
         {
@@ -155,6 +168,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 0
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-11-24",
+          "to_date": "2026-11-30",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
         }
       ]
     },
@@ -182,8 +204,6 @@
     "presion_precio_cerveza": {
       "label": "Presión de precio sobre la cerveza",
       "aliases": [
-        "cerveza de bar cara",
-        "litro de cerveza a 20000 pesos",
         "bar como filtro económico",
         "lata de cerveza a 12000 pesos",
         "birra de 15000 pesos",
@@ -201,7 +221,9 @@
         "abandono por precio",
         "turismo caído 30% real",
         "tarjeta crédito supermercado 43%",
-        "consumo discrecional bajo presión noviembre 2026"
+        "consumo discrecional bajo presión noviembre 2026",
+        "cerveza argentina vs Brasil 2026",
+        "72% trabajadores canasta"
       ],
       "series": [
         {
@@ -283,6 +305,15 @@
           "x_volume": 4,
           "x_engagement": 6,
           "x_views": 122,
+          "news_articles": 2
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-11-24",
+          "to_date": "2026-11-30",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
           "news_articles": 2
         }
       ]
@@ -526,7 +557,9 @@
         "estatus por marca de cerveza",
         "downtrading por calidad percibida",
         "Stella Artois sobrevalorada",
-        "ranking viral de cervezas"
+        "ranking viral de cervezas",
+        "Stella primera linea Heineken",
+        "Quilmes y Brahma tercera linea"
       ],
       "series": [
         {
@@ -554,6 +587,15 @@
           "x_volume": 5,
           "x_engagement": 115,
           "x_views": 24472,
+          "news_articles": 0
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-11-24",
+          "to_date": "2026-11-30",
+          "x_volume": 1,
+          "x_engagement": 8636,
+          "x_views": 258913,
           "news_articles": 0
         }
       ]
@@ -605,13 +647,24 @@
         "tintos refrescados",
         "vino de primavera",
         "vinos de trago fresco",
-        "picada al aire libre"
+        "picada al aire libre",
+        "Borges Zuccardi Soneto del vino",
+        "Chandon mejor espumante"
       ],
       "series": [
         {
           "period_id": "2026-W37",
           "from_date": "2026-09-05",
           "to_date": "2026-09-11",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-11-24",
+          "to_date": "2026-11-30",
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
@@ -1225,6 +1278,15 @@
           "x_engagement": 62,
           "x_views": 12465,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-11-24",
+          "to_date": "2026-11-30",
+          "x_volume": 6,
+          "x_engagement": 14,
+          "x_views": 2187,
+          "news_articles": 2
         }
       ]
     },
@@ -1310,6 +1372,15 @@
           "x_engagement": 55,
           "x_views": 8690,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-11-24",
+          "to_date": "2026-11-30",
+          "x_volume": 7,
+          "x_engagement": 9100,
+          "x_views": 283000,
+          "news_articles": 2
         }
       ]
     },
@@ -1394,6 +1465,15 @@
           "x_volume": 4,
           "x_engagement": 6,
           "x_views": 122,
+          "news_articles": 2
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-11-24",
+          "to_date": "2026-11-30",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
           "news_articles": 2
         }
       ]
@@ -1480,6 +1560,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-11-24",
+          "to_date": "2026-11-30",
+          "x_volume": 5,
+          "x_engagement": 76,
+          "x_views": 41705,
+          "news_articles": 2
         }
       ]
     },
@@ -1565,6 +1654,15 @@
           "x_engagement": 4,
           "x_views": 575,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-11-24",
+          "to_date": "2026-11-30",
+          "x_volume": 9,
+          "x_engagement": 901,
+          "x_views": 45549,
+          "news_articles": 1
         }
       ]
     },
@@ -1650,6 +1748,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-11-24",
+          "to_date": "2026-11-30",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 0
         }
       ]
     },
@@ -1735,6 +1842,15 @@
           "x_engagement": 39,
           "x_views": 2387,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-11-24",
+          "to_date": "2026-11-30",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 2
         }
       ]
     }
