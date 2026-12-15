@@ -5,8 +5,6 @@
     "innovacion_wellness_cerveza": {
       "label": "Innovación wellness en cerveza",
       "aliases": [
-        "cerveza baja en calorias",
-        "cerveza 0.0",
         "cerveza sin alcohol",
         "low alcohol",
         "cerveza baja en calorías",
@@ -24,7 +22,9 @@
         "moderación por contexto",
         "cerveza 0.0 conquista por sabor",
         "hogares sobrios 2026",
-        "4 millones hogares sin alcohol"
+        "4 millones hogares sin alcohol",
+        "0.0 con sabor real",
+        "cerveza sin alcohol belga"
       ],
       "series": [
         {
@@ -116,6 +116,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
         }
       ]
     },
@@ -130,7 +139,10 @@
         "Stones Lemon",
         "Stones Maracuyá",
         "industria cervecera sabores frutales",
-        "innovacion cerveza frutal verano 2026"
+        "innovacion cerveza frutal verano 2026",
+        "Brahma limón",
+        "innovacion cerveza frutal",
+        "Brahma sabor"
       ],
       "series": [
         {
@@ -177,6 +189,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
         }
       ]
     },
@@ -204,12 +225,6 @@
     "presion_precio_cerveza": {
       "label": "Presión de precio sobre la cerveza",
       "aliases": [
-        "bar como filtro económico",
-        "lata de cerveza a 12000 pesos",
-        "birra de 15000 pesos",
-        "birra más barata que agua",
-        "descuento Corona Cero",
-        "cerveza nacional a 18-20 mil pesos",
         "cerveza a $12.000 en restaurante",
         "Quilmes 710 cc en oferta",
         "bebidas caen en supermercados",
@@ -223,7 +238,13 @@
         "tarjeta crédito supermercado 43%",
         "consumo discrecional bajo presión noviembre 2026",
         "cerveza argentina vs Brasil 2026",
-        "72% trabajadores canasta"
+        "72% trabajadores canasta",
+        "no alcanza para birra",
+        "precio birra",
+        "inflation cerveza",
+        "birra inasequible",
+        "economía y cerveza",
+        "costo de la birra"
       ],
       "series": [
         {
@@ -315,17 +336,21 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": 8,
+          "x_engagement": 52,
+          "x_views": 1874,
+          "news_articles": 2
         }
       ]
     },
     "cerveza_ritual_social": {
       "label": "Cerveza como ritual social cotidiano",
       "aliases": [
-        "bodegones de cerveza",
-        "birra en el bar",
-        "juntada en casa",
-        "cerveza como plan",
-        "cerveza en pareja",
         "birras de domingo",
         "cerveza y soledad en casa",
         "Noche de los Bares Notables",
@@ -340,7 +365,12 @@
         "cerveza en after de evento masivo",
         "cerveza en la vereda libertad argentina",
         "salsa de cerveza negra asado",
-        "birra callejera permitida"
+        "birra callejera permitida",
+        "birra con amigos",
+        "juntada cerveza",
+        "asado con Quilmes",
+        "cerveza en casa",
+        "ritual asado Argentina"
       ],
       "series": [
         {
@@ -423,18 +453,21 @@
           "x_engagement": 55,
           "x_views": 8690,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": 2,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
         }
       ]
     },
     "cerveza_y_futbol": {
       "label": "Cerveza, fútbol y pertenencia",
       "aliases": [
-        "birra en el festejo deportivo",
-        "cerveza y pasión argentina",
-        "cerveza en el buffet del club",
-        "Quilmes en Caminito",
-        "Stella sponsor de River",
-        "despedida de Messi",
         "Quilmes en el clásico de Córdoba",
         "fulbito y cerveza",
         "Quilmes y Franco Colapinto",
@@ -448,7 +481,13 @@
         "Copa Sudamericana y cerveza",
         "cerveza en el éxodo hincha",
         "Boca campeón 2026",
-        "Colapinto F1 Argentina"
+        "Colapinto F1 Argentina",
+        "cerveza y fútbol",
+        "birra y el partido",
+        "Quilmes y fútbol",
+        "Trofeo de Campeones cerveza",
+        "hinchada y cerveza",
+        "River Belgrano cerveza"
       ],
       "series": [
         {
@@ -522,6 +561,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": 1,
+          "x_engagement": 411,
+          "x_views": 3885,
+          "news_articles": 1
         }
       ]
     },
@@ -1193,6 +1241,47 @@
           "news_articles": 1
         }
       ]
+    },
+    "quilmes_colapinto_f1": {
+      "label": "Quilmes x Colapinto en F1",
+      "aliases": [
+        "Quilmes Colapinto",
+        "cerveza Colapinto",
+        "F1 Quilmes",
+        "Alpine Buenos Aires Quilmes"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": 1,
+          "x_engagement": 411,
+          "x_views": 3885,
+          "news_articles": 1
+        }
+      ]
+    },
+    "alertas_salud_alcohol_fin_ano": {
+      "label": "Alertas de salud sobre alcohol en fiestas",
+      "aliases": [
+        "sindrome corazon festivo",
+        "alcohol fin de año",
+        "dengue cerveza mosquitos",
+        "fibrilacion auricular alcohol",
+        "alertas medicas diciembre"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": 3,
+          "x_engagement": 6,
+          "x_views": 283,
+          "news_articles": 2
+        }
+      ]
     }
   },
   "pillars": {
@@ -1286,6 +1375,15 @@
           "x_volume": 6,
           "x_engagement": 14,
           "x_views": 2187,
+          "news_articles": 2
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": 3,
+          "x_engagement": 6,
+          "x_views": 283,
           "news_articles": 2
         }
       ]
@@ -1381,6 +1479,15 @@
           "x_engagement": 9100,
           "x_views": 283000,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": 12,
+          "x_engagement": 1024,
+          "x_views": 257300,
+          "news_articles": 1
         }
       ]
     },
@@ -1474,6 +1581,15 @@
           "x_volume": 0,
           "x_engagement": 0,
           "x_views": 0,
+          "news_articles": 2
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": 8,
+          "x_engagement": 52,
+          "x_views": 1874,
           "news_articles": 2
         }
       ]
@@ -1569,6 +1685,15 @@
           "x_engagement": 76,
           "x_views": 41705,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 1
         }
       ]
     },
@@ -1662,6 +1787,15 @@
           "x_volume": 9,
           "x_engagement": 901,
           "x_views": 45549,
+          "news_articles": 1
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": 8,
+          "x_engagement": 48,
+          "x_views": 1583,
           "news_articles": 1
         }
       ]
@@ -1757,6 +1891,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 0
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": 1,
+          "x_engagement": 411,
+          "x_views": 3885,
+          "news_articles": 1
         }
       ]
     },
@@ -1851,6 +1994,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-09",
+          "to_date": "2026-12-15",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 1
         }
       ]
     }

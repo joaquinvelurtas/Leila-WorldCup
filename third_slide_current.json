@@ -2,91 +2,97 @@
   "schema_version": 3,
   "methodology_version": "sauron_insights_v2",
   "period": {
-    "period_id": "2026-W49",
-    "from_date": "2026-11-24",
-    "to_date": "2026-11-30",
+    "period_id": "2026-W51",
+    "from_date": "2026-12-09",
+    "to_date": "2026-12-15",
     "days": 7
   },
   "trend_status": {
     "emerging": [
       {
-        "topic_id": "cerveza_saborizada_frutal",
-        "title": "Cerveceras pivotan a sabores frutales en verano",
-        "summary": "La industria, afectada por el clima y la caída de consumo, apuesta a cervezas frutales y de baja graduación para capturar un paladar que busca propuestas refrescantes y menos amargas.",
-        "current_value": 1,
+        "topic_id": "quilmes_colapinto_f1",
+        "title": "Quilmes x Colapinto: demanda espontánea de producto F1",
+        "summary": "397 likes pidiendo la cerveza Quilmes x Colapinto más el roadshow con 600K personas en CABA configuran un momentum espontáneo que reclama una respuesta de producto o activación concreta.",
+        "current_value": 397,
         "historical_value": null,
         "source_support": [
-          "news",
-          "x"
+          "x",
+          "news"
         ]
       },
       {
-        "topic_id": "innovacion_wellness_cerveza",
-        "title": "Hogares sobrios sin dejar de brindar",
-        "summary": "Entre 4 y 4,4 millones de hogares declaran interés en bebidas sin alcohol y la salud gana presupuesto: la moderación deja de ser nicho y abre espacio concreto a variantes 0.0.",
+        "topic_id": "alertas_salud_alcohol_fin_ano",
+        "title": "Alertas médicas sobre alcohol en fiestas",
+        "summary": "Cardiólogos alertan por síndrome del corazón festivo y un estudio vincula cerveza con más mosquitos del dengue: doble barrera de salud que se activa en diciembre, cuando el consumo tiende a crecer.",
         "current_value": 2,
         "historical_value": null,
         "source_support": [
           "news"
         ]
+      }
+    ],
+    "persistent": [
+      {
+        "topic_id": "innovacion_wellness_cerveza",
+        "title": "Cerveza 0.0 avanza: la barrera del sabor por caer",
+        "summary": "Científicos belgas logran una 0.0 con sabor de cerveza real, cerrando la principal barrera de adopción. Señal activa desde septiembre: cada semana encuentra un nuevo ángulo entre innovación y salud.",
+        "current_value": 1,
+        "historical_value": 2,
+        "source_support": [
+          "news"
+        ]
       },
       {
-        "topic_id": "premium_supermercado",
-        "title": "Jerarquías de marca: Stella arriba, Quilmes en 3ra",
-        "summary": "Un ranking viral con 8 mil likes consagra a Stella y Heineken en la cima y relega a Quilmes y Brahma a tercera línea: la cerveza se usa como marcador de clase y preferencia.",
-        "current_value": 1,
-        "historical_value": null,
+        "topic_id": "presion_precio_cerveza",
+        "title": "Precio de la birra como barómetro económico",
+        "summary": "Un post orgánico ('no alcanza ni para comprar una birra') y datos de inflación anual al 31% con Argentina más cara en dólares sostienen la barrera de precio sobre la categoría semana tras semana.",
+        "current_value": 8,
+        "historical_value": 4,
         "source_support": [
-          "x"
+          "x",
+          "news"
         ]
       }
     ],
-    "persistent": [],
     "declining": []
   },
   "market_radar": {
     "brand": [
       {
         "entity": "Quilmes",
-        "headline": "I+D con rostro de mujer agroindustrial",
-        "summary": "Alejandra Gribaldo lidera mejoramiento genético de cebada en Cervecería y Maltería Quilmes: una narrativa de ciencia, campo y liderazgo femenino para fortalecer identidad corporativa.",
+        "headline": "Colapinto y F1: momentum de marca en ebullición",
+        "summary": "397 likes pidiendo la cerveza Quilmes x Colapinto más el roadshow con 600K configuran un momentum espontáneo que reclama una respuesta de producto o activación concreta de la marca.",
         "asset_key": null
       },
       {
-        "entity": "Stella Artois",
-        "headline": "Top del ranking consumidor orgánico",
-        "summary": "Un ranking personal viral posiciona a Stella en el tope junto a Heineken, confirmando su rol aspiracional y la tracción premium que capitaliza en recitales y salidas sociales.",
+        "entity": "Brahma",
+        "headline": "Pomelo como puerta de entrada para no-birra-fans",
+        "summary": "'Aguante la Brahma' de quienes no gustan del sabor a cerveza. El formato pomelo supera la barrera sensorial y convierte a Brahma en un punto de entrada para consumidores con fricción frente al amargor.",
         "asset_key": null
       }
     ],
     "category": [
       {
-        "entity": "Innovación en sabores",
-        "headline": "Dulces, frutales y bajos en calorías",
-        "summary": "Quilmes y CCU responden a la caída de consumo con lanzamientos frutales, dulces y light para competir con gin y bebidas listas: el portafolio se vuelve más femenino y veraniego.",
+        "entity": "Canal YPF",
+        "headline": "Cerveza fría en la estación: nuevo momento de compra",
+        "summary": "Propuesta de packs fríos de Quilmes en YPF para ir al asado sin pasar por supermercado. Crea un canal de compra de impulso que amplía los momentos de acceso a la categoría.",
         "asset_key": null
       },
       {
-        "entity": "Precio relativo",
-        "headline": "Cerveza argentina cara frente a la región",
-        "summary": "Comparativa viral muestra que la cerveza belga cuesta $1.200 en Brasil vs $2.800 en Argentina: la percepción de 'bebidas caras' se instala en un hogar con 72% debajo de la canasta.",
+        "entity": "Categoría 0.0",
+        "headline": "Sin alcohol con sabor real: la barrera cae",
+        "summary": "El avance belga en sabor de cerveza 0.0 es el paso que faltaba para hacer la categoría masivamente atractiva, justo cuando las alertas médicas navideñas presionan al consumidor a moderar.",
         "asset_key": null
       }
     ],
     "competition": [
       {
-        "entity": "Vino argentino",
-        "headline": "Cultura alta y espumantes premiados",
-        "summary": "Zuccardi lanza blend con 'Soneto del vino' de Borges y Chandon es premiado como mejor espumante: el vino se consolida como territorio cultural y celebratorio frente a la cerveza.",
-        "asset_key": null
-      },
-      {
-        "entity": "Gin y RTDs",
-        "headline": "Avanzan en ocasiones jóvenes",
-        "summary": "Gin, aperitivos y bebidas listas para tomar ganan terreno entre jóvenes y presionan el share de cerveza en reuniones informales, salidas y previas: la competencia ya no es solo con otra birra.",
+        "entity": "Vinos",
+        "headline": "Vinos para brindar: la categoría ocupa el fin de año",
+        "summary": "Guías de los mejores vinos para juntadas de fin de año inundan los medios en diciembre, compitiendo por los brindis y cenas que son también ocasiones core para la cerveza.",
         "asset_key": null
       }
     ],
-    "takeaway": "La industria cervecera pivota a frutal/light mientras crece la sobriedad: oportunidad para elevar Stella aspiracional y renovar Quilmes y Brahma."
+    "takeaway": "Quilmes x Colapinto y Brahma pomelo generan demanda activa mientras alertas de salud y precios comprimen el consumo; canal YPF y 0.0 mejorada abren territorios para el verano."
   }
 }
