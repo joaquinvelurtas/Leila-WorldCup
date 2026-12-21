@@ -1,76 +1,100 @@
 {
   "overview": {
     "portales": {
-      "summary": "La semana prenavideña combina alertas médicas sobre el alcohol en fiestas, avance de la cerveza 0.0 en sabor, presión de precios con Argentina más cara en dólares, nuevas aperturas gastronómicas, el Trofeo de Campeones como gran ocasión deportiva y el fenómeno Colapinto como evento masivo."
+      "summary": "La agenda semanal combina alerta sanitaria sobre alcohol y fiestas, defensa cultural del bar, presión real sobre el ingreso de los hogares, consumo premium ligado al fernet y a la gastronomía italiana, y un pico emocional deportivo con la despedida de Tevez como evento movilizador."
     }
   },
   "pilares": {
     "WELLNESS": [
       {
         "titulo_corto": "Síndrome del corazón festivo",
-        "resumen": "Los cardiólogos alertan sobre fibrilación auricular asociada al consumo excesivo de alcohol en fin de año, reforzando la barrera de salud sobre el alcohol en la categoría.",
-        "medio": "Infobae",
-        "url": "https://www.infobae.com/salud/2026/12/12/sindrome-del-corazon-festivo-la-alerta-de-los-cardiologos-por-el-consumo-excesivo-de-alcohol-en-fin-de-ano"
+        "resumen": "Cardiólogos alertan que las celebraciones con alcohol disparan arritmias y palpitaciones, instalando una barrera de salud concreta frente al consumo excesivo en fiestas.",
+        "medio": "TN",
+        "url": "https://tn.com.ar/salud/bienestar/2026/12/18/palpitaciones-despues-de-una-celebracion-que-es-el-sindrome-del-corazon-festivo-y-por-que-el-alcohol-puede-desencadenarlo"
       },
       {
-        "titulo_corto": "Cerveza y mosquitos del dengue",
-        "resumen": "Un estudio en un festival de música reveló que beber cerveza atrae más mosquitos, sumando un argumento de salud a la conversación sobre consumo de cerveza en el verano.",
+        "titulo_corto": "Alcohol en fiestas, más que resaca",
+        "resumen": "Infobae remarca que beber en exceso durante las fiestas eleva riesgos serios como hemorragia cerebral y empuja la narrativa de moderación e hidratación en pleno pico de consumo.",
         "medio": "Infobae",
-        "url": "https://www.infobae.com/peru/2026/12/12/dengue-beber-cerveza-atrae-mas-a-los-mosquitos-esto-encontro-un-estudio-cientifico"
+        "url": "https://www.infobae.com/salud/2026/12/21/la-resaca-no-es-el-unico-riesgo-de-beber-alcohol-durante-las-fiestas"
       }
     ],
-    "SOCIALIZING": [
+    "SOCIALIZATION": [
       {
-        "titulo_corto": "Nuevo polo gastronómico en Bajo Belgrano",
-        "resumen": "Donde estaba Sucre abre un nuevo restaurante de carnes, sumando una propuesta de salida y ocasión gastronómica al corredor norte de Buenos Aires.",
-        "medio": "La Nación",
-        "url": "https://www.lanacion.com.ar/lifestyle/un-nuevo-restaurante-del-bajo-belgrano-abrio-donde-estaba-sucre-y-se-especializa-en-carnes-todos-nid15122026"
+        "titulo_corto": "Heineken usa sus bares como hub",
+        "resumen": "Heineken convierte sus bares en puntos de retiro de Mercado Libre, usando la red on-trade para atraer nuevos clientes y resignificar el bar como espacio de encuentro útil.",
+        "medio": "Infobae",
+        "url": "https://www.infobae.com/inhouse/2026/12/16/heineken-convierte-sus-bares-en-puntos-de-retiro-y-les-acerca-nuevos-clientes"
+      },
+      {
+        "titulo_corto": "Bares como memoria colectiva",
+        "resumen": "El proyecto Bar de Viejes revaloriza bares de barrio como patrimonio social, reforzando el rol cultural del bar más allá del consumo y abriendo territorio para marcas con identidad local.",
+        "medio": "Infobae",
+        "url": "https://www.infobae.com/sociedad/2026/12/21/hablar-sobre-bares-es-hablar-sobre-historia-social-y-memoria-colectiva-un-proyecto-revaloriza-bares-de-barrio-y-crea-comunidad"
       }
     ],
     "AFFORDABILITY": [
       {
-        "titulo_corto": "Argentina más cara en dólares",
-        "resumen": "Con el IPC subiendo 1,9% y el dólar solo 0,9%, el costo de vida se encareció 1% en dólares según Fundar, presionando el consumo discrecional como salidas y bebidas.",
+        "titulo_corto": "Hogares sin colchón para fin de mes",
+        "resumen": "La mitad de los hogares argentinos gastó ahorros, vendió cosas o se endeudó para llegar a fin de mes, achicando el bolsillo disponible para consumos discrecionales como cerveza en salidas.",
         "medio": "Infobae",
-        "url": "https://www.infobae.com/economia/2026/12/15/la-argentina-esta-cara-o-barata-que-lugar-ocupa-el-pais-en-un-ranking-de-precios-de-america-latina"
+        "url": "https://www.infobae.com/economia/2026/12/21/la-mitad-de-los-hogares-gasto-ahorros-vendio-pertenencias-o-pidio-dinero-prestado-para-llegar-a-fin-de-mes"
       },
       {
-        "titulo_corto": "Inflación noviembre: ~1,8% proyectado",
-        "resumen": "La inflación anual acumula ~31,5% en CABA; las consultoras proyectan desaceleración, pero el contexto sigue condicionando el margen para consumos no esenciales.",
-        "medio": "La Nación",
-        "url": "https://www.lanacion.com.ar/economia/inflacion-de-noviembre-cual-es-el-ipc-acumulado-y-que-proyectan-las-consultoras-para-este-ano-nid15122026"
+        "titulo_corto": "Expensas doble inflación",
+        "resumen": "Las expensas subieron el doble que la inflación en noviembre, sumando presión sobre el gasto fijo del hogar y empujando trade-down y sensibilidad al precio en categorías de consumo discrecional.",
+        "medio": "Infobae",
+        "url": "https://www.infobae.com/economia/2026/12/21/las-expensas-subieron-el-doble-que-la-inflacion-en-noviembre-que-gastos-explican-el-aumento-y-que-puede-pasar-este-mes"
       }
     ],
     "IMAGE": [
       {
-        "titulo_corto": "Betinho perdió todo por el alcohol",
-        "resumen": "El exdelantero del Palmeiras destruyó su carrera y situación económica por el alcoholismo, narrativa que refuerza la asociación negativa entre alcohol y pérdida de identidad.",
-        "medio": "Olé",
-        "url": "https://www.ole.com.ar/informacion-general/betinho-alcohol-palmeiras-presente-crisis-economica_0_tUloBWY9n0.html"
+        "titulo_corto": "Luck Ra y la cábala del fernet",
+        "resumen": "Luck Ra instala el fernet como ritual identitario antes de cada show, reforzando al fernet como código cultural masculino cordobés y marcando una competencia simbólica para la cerveza.",
+        "medio": "Infobae",
+        "url": "https://www.infobae.com/teleshow/2026/12/20/luck-ra-intimo-su-lado-rockero-el-exito-en-masterchef-y-la-cabala-del-fernet"
       }
     ],
-    "TASTE": [
+    "FLAVOR": [
       {
-        "titulo_corto": "0.0 con sabor a cerveza real",
-        "resumen": "Científicos belgas lograron que una cerveza sin alcohol tenga el perfil sensorial de una con alcohol, abriendo una nueva ventana de innovación para la categoría 0.0.",
+        "titulo_corto": "Nueva cocina italiana en Buenos Aires",
+        "resumen": "Cinco restaurantes porteños reinventan la cocina italiana más allá de las pastas, elevando el estándar de sabor y maridaje y empujando ocasiones premium con vino, aperitivo y cerveza artesanal.",
+        "medio": "La Nación",
+        "url": "https://www.lanacion.com.ar/que-sale/no-todo-es-pastas-de-las-albondigas-a-la-berenjena-que-platos-sirven-los-restaurantes-italianos-que-nid17122026"
+      },
+      {
+        "titulo_corto": "Calendario de Adviento con cerveza",
+        "resumen": "El calendario de Adviento se expande a productos adultos como cerveza, mostrando a la cerveza integrada a rituales sofisticados de regalo y descubrimiento de sabor en fin de año.",
         "medio": "Infobae",
-        "url": "https://www.infobae.com/espana/2026/12/09/los-cientificos-belgas-lo-han-conseguido-por-fin-una-00-tendra-el-sabor-de-una-cerveza-con-alcohol-segun-un-estudio"
+        "url": "https://www.infobae.com/america/the-new-york-times/2026/12/21/juguetes-sexuales-cerveza-pescado-en-lata-hay-un-calendario-de-adviento-para-todo-eso"
       }
     ],
     "SPORTS": [
       {
-        "titulo_corto": "Trofeo de Campeones: River vs. Belgrano",
-        "resumen": "La definición entre River y Belgrano se juega el 19 de diciembre en el Kempes de Córdoba; entradas desde $120.000, con alta demanda y gran ocasión de consumo.",
+        "titulo_corto": "Despedida Tevez en La Bombonera",
+        "resumen": "La despedida de Tevez concentró estrellas y emoción en La Bombonera, creando una ocasión masiva de encuentro, pantalla compartida y consumo asociado al fútbol argentino.",
         "medio": "Infobae",
-        "url": "https://www.infobae.com/deportes/2026/12/14/se-confirmo-el-horario-y-el-valor-de-las-entradas-para-el-trofeo-de-campeones-que-jugaran-river-plate-y-belgrano-en-cordoba"
+        "url": "https://www.infobae.com/deportes/2026/12/20/carlos-tevez-tendra-su-partido-despedida-plagado-de-estrellas-en-la-bombonera-hora-tv-y-todos-los-invitados"
+      },
+      {
+        "titulo_corto": "Tevez, el chico de Fuerte Apache",
+        "resumen": "La Nación lee la despedida de Tevez como un rito popular que condensa identidad de barrio y pertenencia futbolera, un territorio cultural natural para marcas cerveceras.",
+        "medio": "La Nación",
+        "url": "https://www.lanacion.com.ar/deportes/futbol/la-despedida-de-tevez-la-noche-en-que-el-chico-de-fuerte-apache-reunio-al-mundo-en-la-bombonera-nid20122026"
       }
     ],
     "EVENTS": [
       {
-        "titulo_corto": "Road show Colapinto: 600K en Buenos Aires",
-        "resumen": "El road show de Alpine con Colapinto convocó 600.000 personas en Buenos Aires, mostrando el potencial de eventos F1 como ocasiones masivas de consumo y activación de marca.",
+        "titulo_corto": "Asado de cancha de Tevez",
+        "resumen": "Pizza canchera, banderita y vinos de 100 puntos en el almuerzo de Tevez muestran cómo el asado se premiumiza sin perder código popular, una tensión relevante para la categoría cerveza.",
+        "medio": "La Nación",
+        "url": "https://www.lanacion.com.ar/sabado/asado-de-cancha-toda-la-intimidad-del-almuerzo-con-el-que-tevez-agasajo-a-sus-amigos-pizza-canchera-nid19122026"
+      },
+      {
+        "titulo_corto": "Noche de las Librerías masiva",
+        "resumen": "La Noche de las Librerías convocó más de 280 mil personas en Corrientes, confirmando el apetito por experiencias urbanas gratuitas y masivas como ocasiones de consumo fuera del hogar.",
         "medio": "Infobae",
-        "url": "https://www.infobae.com/deportes/2026/12/14/alpine-revelo-el-impacto-que-tuvo-el-road-show-de-colapinto-en-un-f1-en-buenos-aires-el-amor-y-la-pasion-estan-ahi"
+        "url": "https://www.infobae.com/cultura/2026/12/20/la-noche-de-las-librerias-reunio-mas-de-280-mil-personas"
       }
     ]
   }
