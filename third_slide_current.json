@@ -2,28 +2,38 @@
   "schema_version": 3,
   "methodology_version": "sauron_insights_v2",
   "period": {
-    "period_id": "2026-W51",
-    "from_date": "2026-12-09",
-    "to_date": "2026-12-15",
+    "period_id": "2026-W52",
+    "from_date": "2026-12-15",
+    "to_date": "2026-12-21",
     "days": 7
   },
   "trend_status": {
     "emerging": [
       {
-        "topic_id": "quilmes_colapinto_f1",
-        "title": "Quilmes x Colapinto: demanda espontánea de producto F1",
-        "summary": "397 likes pidiendo la cerveza Quilmes x Colapinto más el roadshow con 600K personas en CABA configuran un momentum espontáneo que reclama una respuesta de producto o activación concreta.",
-        "current_value": 397,
+        "topic_id": "alertas_salud_alcohol_fin_ano",
+        "title": "Alerta sanitaria sobre alcohol en fiestas",
+        "summary": "Cardiólogos instalan el síndrome del corazón festivo y medios amplifican los riesgos del exceso de alcohol en Navidad, levantando una barrera de salud frente al consumo intenso.",
+        "current_value": 2,
         "historical_value": null,
         "source_support": [
-          "x",
           "news"
         ]
       },
       {
-        "topic_id": "alertas_salud_alcohol_fin_ano",
-        "title": "Alertas médicas sobre alcohol en fiestas",
-        "summary": "Cardiólogos alertan por síndrome del corazón festivo y un estudio vincula cerveza con más mosquitos del dengue: doble barrera de salud que se activa en diciembre, cuando el consumo tiende a crecer.",
+        "topic_id": "presion_precio_cerveza",
+        "title": "Presión económica achica el bolsillo festivo",
+        "summary": "Hogares vaciando ahorros y expensas al doble de la inflación empujan trade-down y sensibilidad al precio; usuarios de X conectan el ritual de abrir una cerveza con la caída del ingreso.",
+        "current_value": 2,
+        "historical_value": null,
+        "source_support": [
+          "news",
+          "x"
+        ]
+      },
+      {
+        "topic_id": "tevez_despedida_momento_cultural",
+        "title": "Despedida de Tevez como ritual popular masivo",
+        "summary": "La Bombonera concentró estrellas globales en torno a Tevez; el evento se lee como ritual popular de pertenencia barrial y futbolera, territorio natural para marcas cerveceras.",
         "current_value": 2,
         "historical_value": null,
         "source_support": [
@@ -31,68 +41,52 @@
         ]
       }
     ],
-    "persistent": [
-      {
-        "topic_id": "innovacion_wellness_cerveza",
-        "title": "Cerveza 0.0 avanza: la barrera del sabor por caer",
-        "summary": "Científicos belgas logran una 0.0 con sabor de cerveza real, cerrando la principal barrera de adopción. Señal activa desde septiembre: cada semana encuentra un nuevo ángulo entre innovación y salud.",
-        "current_value": 1,
-        "historical_value": 2,
-        "source_support": [
-          "news"
-        ]
-      },
-      {
-        "topic_id": "presion_precio_cerveza",
-        "title": "Precio de la birra como barómetro económico",
-        "summary": "Un post orgánico ('no alcanza ni para comprar una birra') y datos de inflación anual al 31% con Argentina más cara en dólares sostienen la barrera de precio sobre la categoría semana tras semana.",
-        "current_value": 8,
-        "historical_value": 4,
-        "source_support": [
-          "x",
-          "news"
-        ]
-      }
-    ],
+    "persistent": [],
     "declining": []
   },
   "market_radar": {
     "brand": [
       {
         "entity": "Quilmes",
-        "headline": "Colapinto y F1: momentum de marca en ebullición",
-        "summary": "397 likes pidiendo la cerveza Quilmes x Colapinto más el roadshow con 600K configuran un momentum espontáneo que reclama una respuesta de producto o activación concreta de la marca.",
+        "headline": "Quilmes Rock 2027 anclada en rock argentino",
+        "summary": "Quilmes activa su festival 2027 sumando Los Auténticos Caligaris, confirmando el rock argentino como passion point propio y recurrente de la marca para la previa del verano.",
         "asset_key": null
       },
       {
-        "entity": "Brahma",
-        "headline": "Pomelo como puerta de entrada para no-birra-fans",
-        "summary": "'Aguante la Brahma' de quienes no gustan del sabor a cerveza. El formato pomelo supera la barrera sensorial y convierte a Brahma en un punto de entrada para consumidores con fricción frente al amargor.",
+        "entity": "Heineken",
+        "headline": "El bar como hub de retail y comunidad",
+        "summary": "Heineken convierte sus bares en puntos de retiro de Mercado Libre, resignificando el bar como nodo útil y aumentando ocasiones de contacto con consumidores jóvenes urbanos.",
         "asset_key": null
       }
     ],
     "category": [
       {
-        "entity": "Canal YPF",
-        "headline": "Cerveza fría en la estación: nuevo momento de compra",
-        "summary": "Propuesta de packs fríos de Quilmes en YPF para ir al asado sin pasar por supermercado. Crea un canal de compra de impulso que amplía los momentos de acceso a la categoría.",
+        "entity": "Bares de barrio",
+        "headline": "Bar como memoria social y pertenencia",
+        "summary": "Bar de Viejes revaloriza bares porteños como patrimonio social; el territorio bar se vuelve a narrar desde identidad y memoria, no sólo desde precio o experiencia.",
         "asset_key": null
       },
       {
-        "entity": "Categoría 0.0",
-        "headline": "Sin alcohol con sabor real: la barrera cae",
-        "summary": "El avance belga en sabor de cerveza 0.0 es el paso que faltaba para hacer la categoría masivamente atractiva, justo cuando las alertas médicas navideñas presionan al consumidor a moderar.",
+        "entity": "Cerveza y gastronomía",
+        "headline": "Dining italiano moderno sube el estándar",
+        "summary": "Cinco restaurantes porteños reinventan la cocina italiana con sabor y maridaje, elevando el ticket y empujando ocasiones premium de consumo fuera del hogar para la categoría.",
         "asset_key": null
       }
     ],
     "competition": [
       {
-        "entity": "Vinos",
-        "headline": "Vinos para brindar: la categoría ocupa el fin de año",
-        "summary": "Guías de los mejores vinos para juntadas de fin de año inundan los medios en diciembre, compitiendo por los brindis y cenas que son también ocasiones core para la cerveza.",
+        "entity": "Fernet",
+        "headline": "Fernet como cábala identitaria pop",
+        "summary": "Luck Ra instala el fernet como ritual masculino cordobés antes de cada show; el fernet gana código cultural joven y disputa ocasiones de previa a la cerveza.",
+        "asset_key": null
+      },
+      {
+        "entity": "Vino",
+        "headline": "Vinos de 100 puntos en la mesa popular",
+        "summary": "El asado de Tevez mezcla pizza canchera con vinos de 100 puntos: el vino premium entra en código popular argentino y disputa prestigio en ocasiones donde manda la cerveza.",
         "asset_key": null
       }
     ],
-    "takeaway": "Quilmes x Colapinto y Brahma pomelo generan demanda activa mientras alertas de salud y precios comprimen el consumo; canal YPF y 0.0 mejorada abren territorios para el verano."
+    "takeaway": "Barrera sanitaria y presión económica conviven con fútbol, rock y bar como territorios de pertenencia donde cerveza disputa espacio con fernet y vino."
   }
 }

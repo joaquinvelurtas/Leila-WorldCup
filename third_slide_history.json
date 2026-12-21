@@ -225,9 +225,6 @@
     "presion_precio_cerveza": {
       "label": "Presión de precio sobre la cerveza",
       "aliases": [
-        "cerveza a $12.000 en restaurante",
-        "Quilmes 710 cc en oferta",
-        "bebidas caen en supermercados",
         "carne a $8.000 consumo no repunta",
         "fin de mes consumo cae",
         "cierre de bodegones",
@@ -244,7 +241,10 @@
         "inflation cerveza",
         "birra inasequible",
         "economía y cerveza",
-        "costo de la birra"
+        "costo de la birra",
+        "hogares sin ahorro llegan a fin de mes",
+        "expensas doble inflación",
+        "destapo cerveza argentina devaluada"
       ],
       "series": [
         {
@@ -345,16 +345,21 @@
           "x_engagement": 52,
           "x_views": 1874,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": 3,
+          "x_engagement": 512,
+          "x_views": 6474,
+          "news_articles": 2
         }
       ]
     },
     "cerveza_ritual_social": {
       "label": "Cerveza como ritual social cotidiano",
       "aliases": [
-        "birras de domingo",
-        "cerveza y soledad en casa",
-        "Noche de los Bares Notables",
-        "asado y cerveza",
         "cerveza al salir del trabajo",
         "cerveza en la previa",
         "cerveza ilimitada en fiestas",
@@ -370,7 +375,11 @@
         "juntada cerveza",
         "asado con Quilmes",
         "cerveza en casa",
-        "ritual asado Argentina"
+        "ritual asado Argentina",
+        "Heineken bares puntos de retiro",
+        "bar como memoria colectiva",
+        "proyecto Bar de Viejes",
+        "bares de barrio patrimonio"
       ],
       "series": [
         {
@@ -462,6 +471,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 2
         }
       ]
     },
@@ -657,7 +675,10 @@
         "fernet en el after",
         "fernet y fandom",
         "mate y fernet en visitas",
-        "alternativa a la cerveza"
+        "alternativa a la cerveza",
+        "Luck Ra cábala del fernet",
+        "fernet ritual cordobés",
+        "fernet previa de show"
       ],
       "series": [
         {
@@ -686,6 +707,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 0
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
         }
       ]
     },
@@ -756,7 +786,9 @@
       "aliases": [
         "cerveza amarga",
         "birra sin sabor",
-        "tomar para encajar"
+        "tomar para encajar",
+        "primera prueba cerveza rechazo",
+        "sabor cerveza desagrada joven"
       ],
       "series": [
         {
@@ -766,6 +798,15 @@
           "x_volume": 11,
           "x_engagement": 32,
           "x_views": 2394,
+          "news_articles": 0
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": 1,
+          "x_engagement": 3869,
+          "x_views": 43789,
           "news_articles": 0
         }
       ]
@@ -874,7 +915,9 @@
         "Festival Bandera y TC",
         "República Folklore Buenos Aires 2026",
         "folklore masivo noviembre",
-        "eventos culturales masivos noviembre 2026"
+        "eventos culturales masivos noviembre 2026",
+        "Noche de las Librerías 280 mil personas",
+        "Corrientes noche cultural"
       ],
       "series": [
         {
@@ -908,6 +951,15 @@
           "period_id": "2026-W48",
           "from_date": "2026-11-18",
           "to_date": "2026-11-24",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
@@ -951,7 +1003,8 @@
         "Martín Fierro de la Música",
         "cerveza y celebración musical",
         "Quilmes Rock 2027",
-        "rock argentino y Quilmes"
+        "rock argentino y Quilmes",
+        "Los Auténticos Caligaris Quilmes Rock"
       ],
       "series": [
         {
@@ -971,6 +1024,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": 1,
+          "x_engagement": 15,
+          "x_views": 2510,
+          "news_articles": 0
         }
       ]
     },
@@ -1020,7 +1082,10 @@
         "restaurantes como experiencia cultural",
         "Gran Dabbang Discovery Gem 2027",
         "restaurante argentino reconocimiento global",
-        "gastronomía argentina premios"
+        "gastronomía argentina premios",
+        "cocina italiana moderna Buenos Aires",
+        "restaurantes italianos que cambian la forma de comer",
+        "dining premium Buenos Aires"
       ],
       "series": [
         {
@@ -1036,6 +1101,15 @@
           "period_id": "2026-W48",
           "from_date": "2026-11-18",
           "to_date": "2026-11-24",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
@@ -1126,7 +1200,10 @@
         "vino aspiracional",
         "Día del Vino Argentino 2026",
         "vino vs cerveza premiumización",
-        "vino bebida nacional"
+        "vino bebida nacional",
+        "vinos 100 puntos",
+        "vino premium asado popular",
+        "vino en código popular argentino"
       ],
       "series": [
         {
@@ -1142,6 +1219,15 @@
           "period_id": "2026-W48",
           "from_date": "2026-11-18",
           "to_date": "2026-11-24",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
@@ -1269,7 +1355,8 @@
         "alcohol fin de año",
         "dengue cerveza mosquitos",
         "fibrilacion auricular alcohol",
-        "alertas medicas diciembre"
+        "alertas medicas diciembre",
+        "riesgo hemorragia cerebral alcohol"
       ],
       "series": [
         {
@@ -1279,6 +1366,34 @@
           "x_volume": 3,
           "x_engagement": 6,
           "x_views": 283,
+          "news_articles": 2
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 2
+        }
+      ]
+    },
+    "tevez_despedida_momento_cultural": {
+      "label": "Despedida de Tevez como momento cultural",
+      "aliases": [
+        "Tevez Bombonera despedida",
+        "Tevez Fuerte Apache ritual",
+        "asado de cancha Tevez pizza canchera"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
           "news_articles": 2
         }
       ]
@@ -1385,6 +1500,15 @@
           "x_engagement": 6,
           "x_views": 283,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 2
         }
       ]
     },
@@ -1488,6 +1612,15 @@
           "x_engagement": 1024,
           "x_views": 257300,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": 8,
+          "x_engagement": 2629,
+          "x_views": 14909,
+          "news_articles": 2
         }
       ]
     },
@@ -1590,6 +1723,15 @@
           "x_volume": 8,
           "x_engagement": 52,
           "x_views": 1874,
+          "news_articles": 2
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": 3,
+          "x_engagement": 512,
+          "x_views": 6474,
           "news_articles": 2
         }
       ]
@@ -1694,6 +1836,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": 5,
+          "x_engagement": 120,
+          "x_views": 321000,
+          "news_articles": 1
         }
       ]
     },
@@ -1797,6 +1948,15 @@
           "x_engagement": 48,
           "x_views": 1583,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": 8,
+          "x_engagement": 152,
+          "x_views": 27200,
+          "news_articles": 2
         }
       ]
     },
@@ -1900,6 +2060,15 @@
           "x_engagement": 411,
           "x_views": 3885,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 2
         }
       ]
     },
@@ -2003,6 +2172,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-21",
+          "x_volume": 1,
+          "x_engagement": 15,
+          "x_views": 2510,
+          "news_articles": 2
         }
       ]
     }
