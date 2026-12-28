@@ -2,41 +2,43 @@
   "schema_version": 3,
   "methodology_version": "sauron_insights_v2",
   "period": {
-    "period_id": "2026-W52",
-    "from_date": "2026-12-15",
-    "to_date": "2026-12-21",
+    "period_id": "2026-W53",
+    "from_date": "2026-12-22",
+    "to_date": "2026-12-28",
     "days": 7
   },
   "trend_status": {
     "emerging": [
       {
         "topic_id": "alertas_salud_alcohol_fin_ano",
-        "title": "Alerta sanitaria sobre alcohol en fiestas",
-        "summary": "Cardiólogos instalan el síndrome del corazón festivo y medios amplifican los riesgos del exceso de alcohol en Navidad, levantando una barrera de salud frente al consumo intenso.",
-        "current_value": 2,
+        "title": "Salud y alcohol en fiestas: el exceso normalizado que preocupa",
+        "summary": "Durante las fiestas, el consumo de alcohol sube incluso entre quienes buscan moderarlo. Las alertas médicas sobre resacas, metabolismo e impacto hepático crecen, pero el consumo festivo no cede.",
+        "current_value": 4,
         "historical_value": null,
         "source_support": [
+          "x",
           "news"
         ]
       },
       {
         "topic_id": "presion_precio_cerveza",
-        "title": "Presión económica achica el bolsillo festivo",
-        "summary": "Hogares vaciando ahorros y expensas al doble de la inflación empujan trade-down y sensibilidad al precio; usuarios de X conectan el ritual de abrir una cerveza con la caída del ingreso.",
-        "current_value": 2,
+        "title": "Birra a USD 25 y consumo navideño planchado",
+        "summary": "Una carta viral en PDE con cerveza a USD 25 choca contra ventas navideñas que apenas crecieron 0,1% interanual. La barrera de precio achica las ocasiones para la categoría en el verano.",
+        "current_value": 6,
         "historical_value": null,
         "source_support": [
-          "news",
-          "x"
+          "x",
+          "news"
         ]
       },
       {
-        "topic_id": "tevez_despedida_momento_cultural",
-        "title": "Despedida de Tevez como ritual popular masivo",
-        "summary": "La Bombonera concentró estrellas globales en torno a Tevez; el evento se lee como ritual popular de pertenencia barrial y futbolera, territorio natural para marcas cerveceras.",
-        "current_value": 2,
+        "topic_id": "cerveza_ritual_social",
+        "title": "El tirón social de la birra en fiestas y verano",
+        "summary": "Aunque arranquen en mate, las juntadas terminan en bar con birras: el tirón social de la cerveza supera la resistencia inicial. El asado y la Peña FC43 de Colapinto refuerzan la categoría en el verano.",
+        "current_value": 6,
         "historical_value": null,
         "source_support": [
+          "x",
           "news"
         ]
       }
@@ -48,45 +50,39 @@
     "brand": [
       {
         "entity": "Quilmes",
-        "headline": "Quilmes Rock 2027 anclada en rock argentino",
-        "summary": "Quilmes activa su festival 2027 sumando Los Auténticos Caligaris, confirmando el rock argentino como passion point propio y recurrente de la marca para la previa del verano.",
+        "headline": "Colapinto y la épica de Navidad",
+        "summary": "El portal deportivo liga a Quilmes con la Copa América ganada en Navidad de 1925. Colapinto, peñas y asado construyen el marco emocional donde la marca puede activar su legado histórico.",
         "asset_key": null
       },
       {
-        "entity": "Heineken",
-        "headline": "El bar como hub de retail y comunidad",
-        "summary": "Heineken convierte sus bares en puntos de retiro de Mercado Libre, resignificando el bar como nodo útil y aumentando ocasiones de contacto con consumidores jóvenes urbanos.",
+        "entity": "Stella Artois",
+        "headline": "Carta viral de verano premium",
+        "summary": "Stella figura en la carta viralized de José Ignacio con cerveza a USD 25. El debate de precios puede transformarse en posicionamiento aspiracional si la marca sostiene la narrativa premium con experiencia.",
         "asset_key": null
       }
     ],
     "category": [
       {
-        "entity": "Bares de barrio",
-        "headline": "Bar como memoria social y pertenencia",
-        "summary": "Bar de Viejes revaloriza bares porteños como patrimonio social; el territorio bar se vuelve a narrar desde identidad y memoria, no sólo desde precio o experiencia.",
+        "entity": "Categoría cerveza",
+        "headline": "Birra mínima social bajo presión",
+        "summary": "Cuando la birra pasa de ser el plan mínimo de juntada a algo fuera del alcance de muchos, la categoría enfrenta una señal de alerta estructural: la ocasión social más básica deja de ser accesible.",
         "asset_key": null
       },
       {
-        "entity": "Cerveza y gastronomía",
-        "headline": "Dining italiano moderno sube el estándar",
-        "summary": "Cinco restaurantes porteños reinventan la cocina italiana con sabor y maridaje, elevando el ticket y empujando ocasiones premium de consumo fuera del hogar para la categoría.",
+        "entity": "Cerveza artesanal",
+        "headline": "Cream Ale para el verano argentino",
+        "summary": "Una cerveza artesanal Cream Ale se posiciona en X para el verano: suave, refrescante y sin apuro. Señal de nicho que apunta a ocasiones de larga permanencia al aire libre en temporada estival.",
         "asset_key": null
       }
     ],
     "competition": [
       {
-        "entity": "Fernet",
-        "headline": "Fernet como cábala identitaria pop",
-        "summary": "Luck Ra instala el fernet como ritual masculino cordobés antes de cada show; el fernet gana código cultural joven y disputa ocasiones de previa a la cerveza.",
-        "asset_key": null
-      },
-      {
-        "entity": "Vino",
-        "headline": "Vinos de 100 puntos en la mesa popular",
-        "summary": "El asado de Tevez mezcla pizza canchera con vinos de 100 puntos: el vino premium entra en código popular argentino y disputa prestigio en ocasiones donde manda la cerveza.",
+        "entity": "Fernet y vino",
+        "headline": "Consumo mixto en la mesa festiva argentina",
+        "summary": "Las ocasiones sociales argentinas combinan fernet, vino y cerveza en la misma mesa. La categoría no compite por sustitución sino por protagonismo dentro del mismo ritual de juntada.",
         "asset_key": null
       }
     ],
-    "takeaway": "Barrera sanitaria y presión económica conviven con fútbol, rock y bar como territorios de pertenencia donde cerveza disputa espacio con fernet y vino."
+    "takeaway": "La birra gana siempre al mate en las juntadas, pero la presión de precio y las alertas de salud comprimen la ocasión en fiestas. El tirón existe; el contexto lo pone a prueba."
   }
 }

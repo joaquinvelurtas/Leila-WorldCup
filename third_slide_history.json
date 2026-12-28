@@ -225,10 +225,6 @@
     "presion_precio_cerveza": {
       "label": "Presión de precio sobre la cerveza",
       "aliases": [
-        "carne a $8.000 consumo no repunta",
-        "fin de mes consumo cae",
-        "cierre de bodegones",
-        "ingreso presionado",
         "cerveza cara",
         "abandono por precio",
         "turismo caído 30% real",
@@ -244,7 +240,11 @@
         "costo de la birra",
         "hogares sin ahorro llegan a fin de mes",
         "expensas doble inflación",
-        "destapo cerveza argentina devaluada"
+        "destapo cerveza argentina devaluada",
+        "cerveza USD 25 PDE",
+        "consumo navideño planchado",
+        "ventas bebidas diciembre caen",
+        "costo de salir a tomar birra"
       ],
       "series": [
         {
@@ -354,16 +354,21 @@
           "x_engagement": 512,
           "x_views": 6474,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 6,
+          "x_engagement": 109,
+          "x_views": 1933,
+          "news_articles": 2
         }
       ]
     },
     "cerveza_ritual_social": {
       "label": "Cerveza como ritual social cotidiano",
       "aliases": [
-        "cerveza al salir del trabajo",
-        "cerveza en la previa",
-        "cerveza ilimitada en fiestas",
-        "picada con cerveza",
         "lata en la calle",
         "birra callejera",
         "cerveza en éxodo futbolero",
@@ -379,7 +384,11 @@
         "Heineken bares puntos de retiro",
         "bar como memoria colectiva",
         "proyecto Bar de Viejes",
-        "bares de barrio patrimonio"
+        "bares de barrio patrimonio",
+        "mate que termina en birra",
+        "asado navideño con birra",
+        "juntada fin de año birra",
+        "birra mínimo social"
       ],
       "series": [
         {
@@ -480,6 +489,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 6,
+          "x_engagement": 157,
+          "x_views": 13296,
+          "news_articles": 1
         }
       ]
     },
@@ -678,7 +696,8 @@
         "alternativa a la cerveza",
         "Luck Ra cábala del fernet",
         "fernet ritual cordobés",
-        "fernet previa de show"
+        "fernet previa de show",
+        "consumo mixto fernet vino birra"
       ],
       "series": [
         {
@@ -716,6 +735,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
         }
       ]
     },
@@ -1041,13 +1069,23 @@
       "aliases": [
         "Haaland tomando mate",
         "mate y fútbol internacional",
-        "ritual argentino exportado"
+        "ritual argentino exportado",
+        "Colapinto mate F1"
       ],
       "series": [
         {
           "period_id": "2026-W43",
           "from_date": "2026-10-15",
           "to_date": "2026-10-21",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
@@ -1334,7 +1372,8 @@
         "Quilmes Colapinto",
         "cerveza Colapinto",
         "F1 Quilmes",
-        "Alpine Buenos Aires Quilmes"
+        "Alpine Buenos Aires Quilmes",
+        "Copa América Navidad Quilmes"
       ],
       "series": [
         {
@@ -1344,6 +1383,15 @@
           "x_volume": 1,
           "x_engagement": 411,
           "x_views": 3885,
+          "news_articles": 1
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
           "news_articles": 1
         }
       ]
@@ -1356,7 +1404,10 @@
         "dengue cerveza mosquitos",
         "fibrilacion auricular alcohol",
         "alertas medicas diciembre",
-        "riesgo hemorragia cerebral alcohol"
+        "riesgo hemorragia cerebral alcohol",
+        "resaca navidad",
+        "alcohol fiestas metabolismo",
+        "exceso alcohol diciembre"
       ],
       "series": [
         {
@@ -1375,6 +1426,15 @@
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
+          "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 4,
+          "x_engagement": 4,
+          "x_views": 4912,
           "news_articles": 2
         }
       ]
@@ -1509,6 +1569,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 4,
+          "x_engagement": 4,
+          "x_views": 4912,
+          "news_articles": 2
         }
       ]
     },
@@ -1621,6 +1690,15 @@
           "x_engagement": 2629,
           "x_views": 14909,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 6,
+          "x_engagement": 157,
+          "x_views": 13296,
+          "news_articles": 1
         }
       ]
     },
@@ -1732,6 +1810,15 @@
           "x_volume": 3,
           "x_engagement": 512,
           "x_views": 6474,
+          "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 6,
+          "x_engagement": 109,
+          "x_views": 1933,
           "news_articles": 2
         }
       ]
@@ -1845,6 +1932,15 @@
           "x_engagement": 120,
           "x_views": 321000,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 4,
+          "x_engagement": 9,
+          "x_views": 19759,
+          "news_articles": 1
         }
       ]
     },
@@ -1957,6 +2053,15 @@
           "x_engagement": 152,
           "x_views": 27200,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 8,
+          "x_engagement": 20,
+          "x_views": 1549,
+          "news_articles": 0
         }
       ]
     },
@@ -2069,6 +2174,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 1
         }
       ]
     },
@@ -2181,6 +2295,15 @@
           "x_engagement": 15,
           "x_views": 2510,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 4,
+          "x_engagement": 11,
+          "x_views": 3625,
+          "news_articles": 1
         }
       ]
     }
