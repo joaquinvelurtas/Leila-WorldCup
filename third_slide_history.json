@@ -5,8 +5,6 @@
     "innovacion_wellness_cerveza": {
       "label": "Innovación wellness en cerveza",
       "aliases": [
-        "cerveza sin alcohol",
-        "low alcohol",
         "cerveza baja en calorías",
         "Stella Artois Pure Gold",
         "Corona sin alcohol",
@@ -24,7 +22,9 @@
         "hogares sobrios 2026",
         "4 millones hogares sin alcohol",
         "0.0 con sabor real",
-        "cerveza sin alcohol belga"
+        "cerveza sin alcohol belga",
+        "0.0 en fiestas",
+        "moderación diciembre"
       ],
       "series": [
         {
@@ -125,6 +125,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
         }
       ]
     },
@@ -225,7 +234,6 @@
     "presion_precio_cerveza": {
       "label": "Presión de precio sobre la cerveza",
       "aliases": [
-        "cerveza cara",
         "abandono por precio",
         "turismo caído 30% real",
         "tarjeta crédito supermercado 43%",
@@ -244,7 +252,8 @@
         "cerveza USD 25 PDE",
         "consumo navideño planchado",
         "ventas bebidas diciembre caen",
-        "costo de salir a tomar birra"
+        "costo de salir a tomar birra",
+        "fin de mes consumo cae"
       ],
       "series": [
         {
@@ -504,7 +513,6 @@
     "cerveza_y_futbol": {
       "label": "Cerveza, fútbol y pertenencia",
       "aliases": [
-        "Quilmes en el clásico de Córdoba",
         "fulbito y cerveza",
         "Quilmes y Franco Colapinto",
         "cerveza en la F1",
@@ -523,7 +531,8 @@
         "Quilmes y fútbol",
         "Trofeo de Campeones cerveza",
         "hinchada y cerveza",
-        "River Belgrano cerveza"
+        "River Belgrano cerveza",
+        "Copa América Navidad Quilmes"
       ],
       "series": [
         {
@@ -605,6 +614,15 @@
           "x_volume": 1,
           "x_engagement": 411,
           "x_views": 3885,
+          "news_articles": 1
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
           "news_articles": 1
         }
       ]

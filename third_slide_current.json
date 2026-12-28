@@ -10,22 +10,23 @@
   "trend_status": {
     "emerging": [
       {
-        "topic_id": "alertas_salud_alcohol_fin_ano",
-        "title": "Salud y alcohol en fiestas: el exceso normalizado que preocupa",
-        "summary": "Durante las fiestas, el consumo de alcohol sube incluso entre quienes buscan moderarlo. Las alertas médicas sobre resacas, metabolismo e impacto hepático crecen, pero el consumo festivo no cede.",
-        "current_value": 4,
+        "topic_id": "mate_identidad_global",
+        "title": "El mate argentino conquista la F1 de la mano de Colapinto",
+        "summary": "Colapinto regaló yerba, alfajores y mate a su compañero de F1; Stroll le devolvió un kit mate. Los códigos culturales argentinos viajan a la élite del automovilismo, ampliando el territorio de la identidad local.",
+        "current_value": 1,
         "historical_value": null,
         "source_support": [
-          "x",
           "news"
         ]
-      },
+      }
+    ],
+    "persistent": [
       {
         "topic_id": "presion_precio_cerveza",
-        "title": "Birra a USD 25 y consumo navideño planchado",
-        "summary": "Una carta viral en PDE con cerveza a USD 25 choca contra ventas navideñas que apenas crecieron 0,1% interanual. La barrera de precio achica las ocasiones para la categoría en el verano.",
+        "title": "Birra a USD 25: la presión de precio escala al verano",
+        "summary": "Una carta viral en PDE con cerveza a USD 25 lleva la presión de precio a las ocasiones de verano premium. La señal lleva meses activa y se intensifica en fiestas y temporada costera.",
         "current_value": 6,
-        "historical_value": null,
+        "historical_value": 3,
         "source_support": [
           "x",
           "news"
@@ -33,18 +34,49 @@
       },
       {
         "topic_id": "cerveza_ritual_social",
-        "title": "El tirón social de la birra en fiestas y verano",
-        "summary": "Aunque arranquen en mate, las juntadas terminan en bar con birras: el tirón social de la cerveza supera la resistencia inicial. El asado y la Peña FC43 de Colapinto refuerzan la categoría en el verano.",
+        "title": "El tirón de la birra: el mate siempre termina en bar",
+        "summary": "El tirón social de la birra sobre el mate es un patrón que se repite: incluso con la intención de no escabiar, las juntadas terminan en bar. El asado y la Peña Colapinto confirman la señal en verano.",
         "current_value": 6,
-        "historical_value": null,
+        "historical_value": 2,
+        "source_support": [
+          "x",
+          "news"
+        ]
+      },
+      {
+        "topic_id": "alertas_salud_alcohol_fin_ano",
+        "title": "Alertas de salud sobre alcohol: señal persistente en fiestas",
+        "summary": "Por tercer período consecutivo las alertas sobre alcohol en fiestas crecen: resacas peores, impacto hepático y metabolismo alterado. El consumo festivo no cede pero la preocupación de bienestar se instala.",
+        "current_value": 4,
+        "historical_value": 3,
         "source_support": [
           "x",
           "news"
         ]
       }
     ],
-    "persistent": [],
-    "declining": []
+    "declining": [
+      {
+        "topic_id": "cerveza_y_futbol",
+        "title": "Cerveza y fútbol: la ocasión se apaga en el verano",
+        "summary": "Tras el pico de engagement en la temporada de fútbol, la conexión cerveza-fútbol desaparece en diciembre. Colapinto y el automovilismo reemplazaron al fútbol como passion point deportivo esta semana.",
+        "current_value": 0,
+        "historical_value": 1,
+        "source_support": [
+          "news"
+        ]
+      },
+      {
+        "topic_id": "innovacion_wellness_cerveza",
+        "title": "Cerveza sin alcohol pierde conversación en fiestas",
+        "summary": "El interés por cervezas 0.0 y low-alcohol, que tuvo picos altos en la primavera, llega silencioso a diciembre. Las fiestas reinstalan el consumo pleno y la moderación queda en pausa.",
+        "current_value": 0,
+        "historical_value": 12,
+        "source_support": [
+          "news"
+        ]
+      }
+    ]
   },
   "market_radar": {
     "brand": [
@@ -57,7 +89,7 @@
       {
         "entity": "Stella Artois",
         "headline": "Carta viral de verano premium",
-        "summary": "Stella figura en la carta viralized de José Ignacio con cerveza a USD 25. El debate de precios puede transformarse en posicionamiento aspiracional si la marca sostiene la narrativa premium con experiencia.",
+        "summary": "Stella figura en la carta viral de José Ignacio con cerveza a USD 25. El debate de precios puede transformarse en posicionamiento aspiracional si la marca sostiene la narrativa premium con experiencia.",
         "asset_key": null
       }
     ],
